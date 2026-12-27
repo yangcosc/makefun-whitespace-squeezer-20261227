@@ -25,7 +25,8 @@ let written = 0;
 let started = false;
 let pending = false;
 
-for (let i = 0; i < input.length; i++) {
+const length = input.length;
+for (let i = 0; i < length; i++) {
   const byte = input[i];
   if (byte === 0x20 || byte === 0x09) {
     if (started) pending = true;
